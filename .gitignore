@@ -1,0 +1,19 @@
+# Visual Studio Cache & Database
+.vs/
+*.db
+*.opensdf
+*.sdf
+*.ipch
+
+# Compiled Binaries & Object Files
+Debug/
+Release/
+x64/
+*.obj
+*.exe
+*.pdb
+*.idb
+*.ilk
+
+# User-Specific Settings (Keep the project file, hide your local settings)
+*.vcxproj.user
